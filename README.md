@@ -6,11 +6,7 @@ A web-based **Project Management System** designed to organize project-related a
 
 <!-- Add your dashboard screenshots to the screenshots folder -->
 
-### Main Dashboard
-![Project Management Dashboard](screenshots/dashboard.png)
-
-### Additional Dashboard View
-![Dashboard Overview](screenshots/dashboard-overview.png)
+Open http://localhost:5173 with your browser to see the result.
 
 ## ✨ Features
 
