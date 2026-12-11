@@ -5,8 +5,8 @@ A web-based **Project Management System** designed to organize project-related a
 ## 📸 Dashboard Preview
 
 <!-- Add your dashboard screenshots to the screenshots folder -->
+https://koruproluammu.github.io/Project-Management-System/
 
-Open http://localhost:5173 with your browser to see the result.
 
 ## ✨ Features
 
